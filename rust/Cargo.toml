@@ -1,0 +1,13 @@
+# RENAMING: "name" below sets the library filename (libhello_world.dylib / .so, hello_world.dll).
+# If you change it, update every path in godot/HelloWorld.gdextension. See README.md.
+
+[package]
+name = "hello_world" # Part of the dynamic library name; must match the paths in godot/HelloWorld.gdextension.
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"] # Compile this crate to a dynamic C library.
+
+[dependencies]
+godot = "0.5.6"
