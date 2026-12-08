@@ -1,6 +1,94 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dtuqtwv824au6"]
 
-[node name="Main" type="Node2D"]
+[ext_resource type="Texture2D" uid="uid://pyrdwgq36chy" path="res://assets/trampeter/trampeter-13.png" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://c50o45ja5u21" path="res://assets/trampeter/empty-bar.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://l1diytggqm77" path="res://assets/trampeter/trampeter-12.png" id="2_1bvp3"]
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(576, 324)
+[node name="Main" type="Node2D" unique_id=764672281]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=985830597]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=155850933]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HungerBar" type="HungerBar" parent="CanvasLayer/Control" unique_id=134881564]
+full = ExtResource("1_h2yge")
+half = ExtResource("2_1bvp3")
+empty = ExtResource("1_ig7tw")
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -9.0
+offset_right = 80.0
+grow_vertical = 0
+scale = Vector2(5, 5)
+pivot_offset = Vector2(0, 9)
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=1839373169]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect7" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=940108853]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect8" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=975763998]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect9" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=1223662744]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect10" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=1508535789]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=1062624599]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=1280251390]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=1415972671]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect5" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=474108709]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="TextureRect6" type="TextureRect" parent="CanvasLayer/Control/HungerBar" unique_id=1330278948]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 2
+
+[node name="Player" type="Player" parent="." unique_id=624049324]

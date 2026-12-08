@@ -3,7 +3,6 @@
 
 # Godot
 /godot/.godot/
-/godot/*.import
 
 # macOS
 .DS_Store
